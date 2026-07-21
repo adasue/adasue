@@ -1,7 +1,7 @@
-## Hey there 👋
-
-I'm Ada Su, a student and aspiring computer engineer interested in AI, mobile development, and sustainable technology.
-I enjoy turning ideas into real projects and learning new things by building them.
-I'm currently working on a few projects **soon to be added here**, focusing on real-world problems in agriculture, transportation, and sustainability.
+## Hey there 👋\n
+\n
+I'm Ada Su, a student and aspiring computer engineer interested in AI, mobile development, and sustainable technology.\n
+I enjoy turning ideas into real projects and learning new things by building them.\n
+I'm currently working on a few projects **soon to be added here**, focusing on real-world problems in agriculture, transportation, and sustainability.\n
 My main tools are **Java, Python, Flutter, Firebase, and Github**
 
