@@ -1,4 +1,4 @@
-## Hey there 👋<br><br><br>
+## Hey there 👋<br><br>
 
 I'm Ada Su, a student and aspiring computer engineer interested in AI, mobile development, and sustainable technology.<br>
 I enjoy turning ideas into real projects and learning new things by building them.<br>
